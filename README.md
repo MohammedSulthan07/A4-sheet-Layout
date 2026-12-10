@@ -139,9 +139,3 @@ This project is open-source. You can add an MIT License to the repository if you
 ## Try it out
 
 https://a4-sheet-chi.vercel.app/
-
-\<p align="center">
-&#x20; \<strong>Sheetly – Make Every Sheet Count.\</strong>
-&#x20; \<br>
-&#x20; Built to make image arrangement simple, fast, and effortless.
-\</p>
