@@ -1,9 +1,5 @@
 # Sheetly – A4 Image Arranger
 
-\<p align="center">   \<strong>Arrange multiple images into perfectly organized A4 sheets.\</strong> \</p>
-
-\<p align="center">   A modern, browser-based image arrangement tool that automatically organizes your images into printable A4 pages and exports them as PDF. \</p>
-
 ---
 
 ## ✨ Overview
@@ -139,6 +135,10 @@ Contributions, suggestions, and bug reports are welcome!
 This project is open-source. You can add an MIT License to the repository if you want to allow reuse, modification, and distribution under its terms.
 
 ---
+
+## Try it out
+
+https://a4-sheet-chi.vercel.app/
 
 \<p align="center">
 &#x20; \<strong>Sheetly – Make Every Sheet Count.\</strong>
